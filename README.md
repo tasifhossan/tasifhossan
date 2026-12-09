@@ -19,10 +19,15 @@ I build production-style web platforms: role-based REST APIs, authentication and
 
 ## GitHub Stats
 
+<!-- STATS:START (GitHub Action cards. Swap this block when self-hosted github-readme-stats is ready) -->
 <p align="center">
-  <img src="https://github-stats-extended-frontend-ashy-ten.vercel.app/api?username=tasifhossan&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub Stats" height="165" />
-  <img src="https://github-stats-extended-frontend-ashy-ten.vercel.app/api/top-langs/?username=tasifhossan&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false&layout=compact" alt="Top Langs" height="165" />
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details" />
 </p>
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" width="49%" />
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most used languages" width="49%" />
+</p>
+<!-- STATS:END -->
 
 ## Contact
 
